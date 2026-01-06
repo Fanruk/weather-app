@@ -1,0 +1,8 @@
+sqlite3
+streamlit
+requests
+pandas
+sklearn.linear_model
+random
+json
+datetime
